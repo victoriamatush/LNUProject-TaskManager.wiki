@@ -1,1 +1,15 @@
-.
+Handling concurrent requests in a Task Manager application, which likely involves frequent interactions with a SQL Server database, requires careful consideration to ensure data consistency and avoid conflicts.
+
+### Async/Await and Task Parallel Library (TPL)
+The Async/Await technique is a powerful concurrency approach that revolutionizes asynchronous programming in C#. It provides a more intuitive and readable way to write asynchronous code, making it easier to handle I/O-bound tasks efficiently.
+This approach is particularly useful for I/O-bound tasks, where the main thread would otherwise be blocked while waiting for the completion of an operation. By releasing the thread, other tasks can be executed concurrently, leading to improved performance and responsiveness of the application.
+Furthermore, Async/Await also simplifies error handling in asynchronous code. Traditionally, handling exceptions in asynchronous code was challenging due to the complex nature of callbacks. However, with Async/Await, exceptions can be caught and handled using try-catch blocks, just like in synchronous code, making error handling more straightforward and maintainable.
+
+### Concurrent Collections
+Concurrent collections are a type of data structure that are designed to be used in multi-threaded environments. They are specifically created to ensure thread safety, which means that they can be accessed and modified by multiple threads simultaneously without causing any data corruption or race conditions.
+Concurrent collections are implemented using synchronization techniques such as locks, semaphores, and atomic operations. These techniques ensure that only one thread can access the collection at a time, and that any modifications made to the collection are synchronized across all threads.
+Some examples of concurrent collections include ConcurrentQueue, ConcurrentStack, ConcurrentBag, and ConcurrentDictionary. These collections are optimized for high concurrency scenarios, where multiple threads need to access and modify the collection at the same time.
+
+### Tranasctions on SQL side
+When working with a database, it is often necessary to perform multiple SQL statements in a sequence to achieve a desired outcome. For example, updating a customer's information may require several SQL statements to be executed in a specific order. However, if any one of these statements fails, the entire operation may be compromised, leaving the database in an inconsistent state.
+Transactions provide several benefits, including data consistency, reliability, and atomicity. By grouping SQL statements into transactions, developers can ensure that data is always in a consistent state, even in the event of a failure. Transactions also provide reliability by guaranteeing that all statements are executed or none at all. Finally, transactions provide atomicity, meaning that the entire operation is treated as a single, indivisible unit of work.
