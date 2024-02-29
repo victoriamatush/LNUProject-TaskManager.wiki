@@ -41,3 +41,5 @@ Budget Breakdown:
 * Technological resources cover expenses related to software and hardware required for development, testing, and deployment. We already have laptops and free Visual Studio & Visual Studio Code, so nothing to be spent here.
 * Training and miscellaneous expenses include costs associated with user training, meetings, and other project-related activities. As we have neither money nor real users, we are not including that part of project development to our plan.
 * Contingency fund is allocated to handle unexpected expenses or changes in project scope. But expenses are still zero.
+
+
