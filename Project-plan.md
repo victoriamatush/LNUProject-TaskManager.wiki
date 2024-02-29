@@ -16,6 +16,8 @@ Schedule: https://drive.google.com/drive/u/0/folders/1Hiwua3W3HoG47Y1aweHsLsq32U
 
 * Human Resources:
 Software developer (2)
+***
+
 Tester (1 also a software developer )
 Product owner(1 also a software developer)
 * Financial Resources:
