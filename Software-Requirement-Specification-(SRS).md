@@ -9,41 +9,80 @@ Add Subtasks to Tasks
 Set Task Dependencies
 * As a user, I want to define dependencies between tasks to ensure they are completed in the correct order.
 
+***
+
+
 Assign Task Followers
 * As a user, I want to add followers to tasks so they can receive updates and notifications about task progress.
 
+***
+
+
 Track Task History
-As a user, I want to view a history of changes made to tasks, including who made the changes and when.
+* As a user, I want to view a history of changes made to tasks, including who made the changes and when.
+
+***
+
 
 Create Task Templates
-As a user, I want to save task templates for recurring tasks to save time on task creation.
+* As a user, I want to save task templates for recurring tasks to save time on task creation.
+
+***
+
 
 Set Project Budget
-As a user, I want to allocate a budget to each project and track expenses against it.
+* As a user, I want to allocate a budget to each project and track expenses against it.
+
+***
+
 
 Define Project Milestones
-As a user, I want to set milestones within projects to mark significant progress points.
+* As a user, I want to set milestones within projects to mark significant progress points.
+
+***
+
 
 Assign Project Owners
-As a user, I want to designate project owners who are responsible for overseeing project execution.
+* As a user, I want to designate project owners who are responsible for overseeing project execution.
+
+***
+
 
 View Project Progress
-As a user, I want to see an overview of project progress, including completed tasks and remaining work.
+* As a user, I want to see an overview of project progress, including completed tasks and remaining work.
+
+***
+
 
 Forgot Password Functionality
-As a user, I want the ability to reset my password if I forget it.
+* As a user, I want the ability to reset my password if I forget it.
+
+***
+
 
 Two-Factor Authentication
-As a user, I want the option to enable two-factor authentication for added security.
+* As a user, I want the option to enable two-factor authentication for added security.
+
+***
+
 
 Automated Task Prioritization
-As a user, I want the system to automatically prioritize tasks based on deadlines and dependencies.
+* As a user, I want the system to automatically prioritize tasks based on deadlines and dependencies.
+
+***
+
 
 Customizable Task Views
-As a user, I want to customize my task view with different layouts and sorting options.
+* As a user, I want to customize my task view with different layouts and sorting options.
+
+***
+
 
 Save Custom Filters
-As a user, I want to save custom search filters for quick access to frequently used criteria.
+* As a user, I want to save custom search filters for quick access to frequently used criteria.
+
+***
+
 
 Advanced Search Options
 As a user, I want advanced search options, such as Boolean operators and wildcard searches, for more precise results.
