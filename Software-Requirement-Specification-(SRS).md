@@ -85,7 +85,9 @@ Save Custom Filters
 
 
 Advanced Search Options
-As a user, I want advanced search options, such as Boolean operators and wildcard searches, for more precise results.
+* As a user, I want advanced search options, such as Boolean operators and wildcard searches, for more precise results.
+
+***
 
 Real-Time System Status Updates
 As a user, I want real-time updates on the system status to be informed of any issues or downtime.
