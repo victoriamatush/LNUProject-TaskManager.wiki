@@ -15,16 +15,16 @@ Schedule: https://drive.google.com/drive/u/0/folders/1Hiwua3W3HoG47Y1aweHsLsq32U
 > Allocate Resources:
 
 * Human Resources:
-* * Software developer (2)
-* * Tester (1 also a software developer )
-* * Product owner(1 also a software developer)
+Software developer (2)
+Tester (1 also a software developer )
+Product owner(1 also a software developer)
 * Financial Resources:
-* * Software development tools and licenses
-* * Infrastructure costs (servers, hosting)
+Software development tools and licenses
+Infrastructure costs (servers, hosting)
 * Technological Resources:
-* * Development tools (IDEs, version control)
-* * Testing tools (automated testing frameworks)
-* * Deployment platforms (cloud services, servers)
+Development tools (IDEs, version control)
+Testing tools (automated testing frameworks)
+Deployment platforms (cloud services, servers)
 
 > Establish a Budget:
 
