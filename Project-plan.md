@@ -1,5 +1,6 @@
 Schedule: https://drive.google.com/drive/u/0/folders/1Hiwua3W3HoG47Y1aweHsLsq32UCWy2-9
 > Dependencies:
+
 Planning phase tasks must be completed before the development phase begins.
 Development tasks are dependent on the completion of software architecture and design.
 Testing tasks rely on the completion of development tasks.
