@@ -1,1 +1,1 @@
-![Schedule](https://drive.google.com/drive/u/0/folders/1Hiwua3W3HoG47Y1aweHsLsq32UCWy2-9)
+https://drive.google.com/drive/u/0/folders/1Hiwua3W3HoG47Y1aweHsLsq32UCWy2-9
