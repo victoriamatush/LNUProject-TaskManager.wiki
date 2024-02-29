@@ -1,13 +1,13 @@
 We have created a Board on Github (link: https://github.com/users/victoriamatush/projects/2/views/1 ), here are 50 user stories with description:
 
 Add Subtasks to Tasks
-As a user, I want to break down tasks into smaller subtasks for better organization and tracking.
+* As a user, I want to break down tasks into smaller subtasks for better organization and tracking.
 
 Set Task Dependencies
-As a user, I want to define dependencies between tasks to ensure they are completed in the correct order.
+* As a user, I want to define dependencies between tasks to ensure they are completed in the correct order.
 
 Assign Task Followers
-As a user, I want to add followers to tasks so they can receive updates and notifications about task progress.
+* As a user, I want to add followers to tasks so they can receive updates and notifications about task progress.
 
 Track Task History
 As a user, I want to view a history of changes made to tasks, including who made the changes and when.
