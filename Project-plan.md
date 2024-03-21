@@ -1,4 +1,7 @@
 Schedule: https://drive.google.com/drive/u/0/folders/1Hiwua3W3HoG47Y1aweHsLsq32UCWy2-9
+
+![image](https://github.com/victoriamatush/LNUProject-TaskManager/assets/150855497/8ab37ee6-5fb7-40a1-9c2a-5df0f4a71825)
+
 > Dependencies:
 
 * Planning phase tasks must be completed before the development phase begins.
@@ -25,6 +28,8 @@ Schedule: https://drive.google.com/drive/u/0/folders/1Hiwua3W3HoG47Y1aweHsLsq32U
 * * Development tools (IDEs, version control)
 * * Testing tools (automated testing frameworks)
 * * Deployment platforms (cloud services, servers)
+
+![image](https://github.com/victoriamatush/LNUProject-TaskManager/assets/150855497/fd9d1441-9b3e-4df2-aea2-a36b3710db26)
 
 > Establish a Budget:
 
